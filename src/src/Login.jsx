@@ -1,5 +1,5 @@
 import { useState } from "react";
-const PASSWORD = "mipassword123";
+const PASSWORD = "totiludi1";
 export default function Login({ onLogin }) {
   const [pass, setPass] = useState("");
   const [error, setError] = useState(false);
